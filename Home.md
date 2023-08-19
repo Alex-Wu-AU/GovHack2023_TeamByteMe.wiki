@@ -1,0 +1,36 @@
+Welcome to the GovHack2023_TeamByteMe wiki!
+
+Our notes from the discussion:
+
+Staying one step ahead
+
+(Trill to supply)
+The types of people or roles that are susceptible to being scammed
+How are scammers incentivising people to take an action?
+Can you see patterns in what makes a person susceptible?
+What behaviour can scammers exploit?
+When are people most susceptible to being scammed? What are they doing?
+What are the vulnerabilities of scammers? How could this be exploited to prevent scams?
+
+# project description
+using x data to explain and assist in ensuring people do not provide sensitive or confidential information, share their password or PIN, approve scam invoices or payments, or allowing someone into a private building.
+
+this data is supported by x and y and helps us to show what is required.
+
+# data story
+fill in content
+
+# evidence of work
+- GitHub
+
+# 3 minute video
+- Powtoon
+
+# homepage or demo
+- Figma
+
+# datasets used
+x
+
+# challenges entered
+1
