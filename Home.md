@@ -4,6 +4,8 @@ Our notes from the discussion:
 
 Staying one step ahead
 
+We want you to **use data **to provide insights, i**dentify online intervention points** and/or **possible digital solutions **that could prevent people from falling for any type of online scam, **whether that be at home or at work**.
+
 (Trill to supply)
 The types of people or roles that are susceptible to being scammed
 How are scammers incentivising people to take an action?
